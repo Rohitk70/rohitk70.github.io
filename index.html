@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Karumuri Rohit</title>
-<meta name="description" content="Resume of Karumuri Rohit: AI and software. A quiet lake, a few small fish, and a plain resume.">
+<meta name="description" content="Resume of Karumuri Rohit: AI and software. A quiet lake, a man, his dog, and a plain resume.">
 <meta name="theme-color" content="#03121a">
 <link rel="canonical" href="https://rohitk70.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rohitk70.github.io/">
 <meta property="og:title" content="Karumuri Rohit: AI and software">
-<meta property="og:description" content="A quiet lake, a few small fish, and a plain resume. Ask my final-year project a question while you are here.">
+<meta property="og:description" content="A quiet lake, a man, his dog, and a plain resume. Ask my final-year project a question while you are here.">
 <meta property="og:image" content="https://rohitk70.github.io/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -59,7 +59,7 @@ code{font:500 15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;ove
 output{color:var(--soft)}
 
 header{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:8px;padding:10px max(var(--gut),calc((100% - 1240px)/2));font-size:17px}
-header::before{content:"";position:absolute;inset:0 0 -26px;z-index:-1;background:linear-gradient(rgba(4,20,26,.94) 45%,rgba(4,20,26,0));opacity:0;transition:opacity .4s;pointer-events:none}
+header::before{content:"";position:absolute;inset:0 0 -26px;z-index:-1;background:linear-gradient(rgba(4,20,26,.985) 62%,rgba(4,20,26,0));opacity:0;transition:opacity .4s;pointer-events:none}
 header.deep::before{opacity:1}
 header .me{font-size:25px;margin-right:auto;text-decoration:none;padding:9px 0;opacity:0;transition:opacity .4s;pointer-events:none;white-space:nowrap}
 header.deep .me{opacity:1;pointer-events:auto}
@@ -78,6 +78,10 @@ section{position:relative;padding:0 var(--gut)}
 #top{min-height:138vh;min-height:138svh;padding-top:clamp(72px,10.5vh,104px)}
 #top .in{display:grid;gap:14px;justify-items:start}
 #top .row{margin-top:5px}
+#dive{gap:10px;background:#ffe09a;border-color:#ffe09a;color:var(--ink);font-weight:600;box-shadow:0 0 30px rgba(255,214,130,.36)}#dive:hover{background:#ffecc0}
+#dive svg{width:11px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#dive.bite{animation:bite 1.25s ease-out}
+@keyframes bite{0%,to{transform:none}14%{transform:translateY(8px)}32%{transform:translateY(-3px)}48%{transform:translateY(5px)}66%{transform:translateY(-1.5px)}82%{transform:translateY(1.5px)}}
 #man{position:absolute;background:none;border:0;cursor:pointer;padding:0}
 #say{position:absolute;margin:0;white-space:nowrap;font-size:18px;font-weight:500;opacity:0;transition:opacity .7s;pointer-events:none;text-shadow:0 1px 8px rgba(3,18,26,.9)}
 #say.on{opacity:1}
@@ -190,7 +194,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 
 <section id="top"><div class="in"><h1>Karumuri Rohit</h1>
 <p class="lead">AI and software. Fresh out of MIT Manipal, living in Hyderabad, looking for a first job.</p>
-<div class="row"><a class="btn full" href="#resume">Resume</a><button class="btn" type="button" id="dive">Follow the line</button></div></div>
+<div class="row"><button class="btn" type="button" id="dive">Follow the line<svg viewBox="0 0 12 17" aria-hidden="true"><path d="M6 1.500v13.500M1.200 10.200 6 15l4.800-4.800"/></svg></button><a class="btn" href="#resume">Resume</a></div></div>
 <button id="man" type="button" aria-label="Say something to the man in the boat"></button><p id="say" aria-live="off"></p>
 </section>
 
@@ -205,7 +209,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 </div></section>
 
 <section id="fish"><div class="in">
-<div class="say"><h2>Small fish, mostly</h2>
+<div class="say"><h2>Small fish so far.<br>I’m after the big one.</h2>
 <p>Languages, Android, databases, machine learning, networks. I’ll try anything once. Tap one.</p></div>
 <div class="sea" id="tank">
 <button class="fish" type="button" data-k="0"><span>Python</span></button>
@@ -706,7 +710,7 @@ function drawRope(now,dt){const r=Rope,n=r.n;if(!n)return;const a=clamp(((Y-240-
  if(b>=n-1){const x=X(n-1),y=r.y0+(n-1)*r.step-Y,k=still?0:Math.sin(t*.8)*.12;ox.save();ox.translate(x,y);ox.rotate(k);ox.strokeStyle='#f3fbf9';ox.lineWidth=2;ox.beginPath();ox.arc(0,3,3,0,TAU);ox.stroke();ox.beginPath();ox.moveTo(0,6);ox.lineTo(0,22);ox.arc(-7,22,7,0,Math.PI*.98);ox.lineTo(-10.5,17.5);ox.stroke();ox.restore()}}
 
 /* ---------- sound ----------
-   Off until you ask. Everything you hear is made here from sine waves and noise; nothing is downloaded. */
+   It begins when you follow the line, or when you ask. Everything you hear is made here from sine waves and noise; nothing is downloaded. */
 const EAR={ac:null,on:false,t:0,song:0};
 const NOTES=[0,2,4,7,9]; // sa ri ga pa dha: the five notes of raga Mohanam
 const pitch=i=>146.83*Math.pow(2,(NOTES[((i%5)+5)%5]+12*Math.floor(i/5))/12);
@@ -726,7 +730,7 @@ const tick=v=>{if(!EAR.on)return;const n=performance.now();if(n-EAR.t<75)return;
 let keyed=0;const beep=on=>{if(!EAR.on||keyed===on)return;keyed=on;EAR.key.gain.setTargetAtTime(on?.05:0,EAR.ac.currentTime,.008)};
 function whaleSong(){const a=EAR.ac,t=a.currentTime+.05,o=a.createOscillator(),v=a.createOscillator(),vg=a.createGain(),g=a.createGain(),s=.85+Math.random()*.4;o.type='sine';o.frequency.setValueAtTime(150*s,t);o.frequency.exponentialRampToValueAtTime(228*s,t+1.3);o.frequency.exponentialRampToValueAtTime(118*s,t+3.8);v.frequency.value=5.2;vg.gain.value=3.5;v.connect(vg);vg.connect(o.frequency);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.050,t+.8);g.gain.linearRampToValueAtTime(.032,t+2.4);g.gain.linearRampToValueAtTime(0,t+4.1);o.connect(g);g.connect(EAR.room);o.start(t);v.start(t);o.stop(t+4.3);v.stop(t+4.3)}
 function ears(now){if(!EAR.on)return;if(now-(EAR.f||0)>200){EAR.f=now;EAR.water.frequency.setTargetAtTime(mix(560,170,clamp((Y-Sea.wl*.4)/(H*2.5))),EAR.ac.currentTime,.4)}if(!(holding('led')&&THING[Tank.k]==='led'))beep(0);if(G.v<.45&&now>EAR.song){if(EAR.song)whaleSong();EAR.song=now+(EAR.song?13e3+Math.random()*9e3:2600)}}
-$('#snd').onclick=e=>{const b=e.currentTarget;if(!EAR.ac&&!wakeEar())return;EAR.on=!EAR.on;const a=EAR.ac;clearTimeout(EAR.nap);if(EAR.on)a.resume();EAR.out.gain.cancelScheduledValues(a.currentTime);EAR.out.gain.setTargetAtTime(EAR.on?.9:0,a.currentTime,EAR.on?.7:.12);if(!EAR.on)EAR.nap=setTimeout(()=>a.suspend(),900);b.textContent=EAR.on?'Mute':'Sound';EAR.song=0;if(EAR.on)setTimeout(()=>note(0),500)};
+$('#snd').onclick=e=>{const b=e.currentTarget;if(!EAR.ac&&!wakeEar())return;EAR.on=!EAR.on;if(!EAR.on)EAR.hush=true;const a=EAR.ac;clearTimeout(EAR.nap);if(EAR.on)a.resume();EAR.out.gain.cancelScheduledValues(a.currentTime);EAR.out.gain.setTargetAtTime(EAR.on?.9:0,a.currentTime,EAR.on?.7:.12);if(!EAR.on)EAR.nap=setTimeout(()=>a.suspend(),900);b.textContent=EAR.on?'Mute':'Sound';EAR.song=0;if(EAR.on)setTimeout(()=>note(0),500)};
 document.addEventListener('visibilitychange',()=>{if(EAR.ac&&EAR.on)document.hidden?EAR.ac.suspend():EAR.ac.resume()});
 
 /* ---------- the drawing surface ---------- */
@@ -745,7 +749,7 @@ let roomW=0;
 function keepRoom(){const a=$('#ans'),w=a.clientWidth;if(!w||w===roomW)return;roomW=w;const c=document.createElement('div');c.className='ans';c.style.cssText='position:absolute;visibility:hidden;min-height:0;width:'+w+'px';a.parentNode.append(c);let h=0;for(const i of SHOWN){const q=QS[i];c.textContent='';fillAnswer(q,c);h=Math.max(h,c.offsetHeight)}c.remove();a.style.minHeight=h+'px'}
 function layout(){W=root.clientWidth;keepRoom();Hc=gc.clientHeight||innerHeight;H=Math.min(innerHeight,Hc);small=W<=820;dpr=Math.min(devicePixelRatio||1,2);
  for(const[c,k]of[[gc,dpr*quality],[oc,dpr]]){const w=Math.round(W*k),h=Math.round(Hc*k);if(c.width!==w||c.height!==h){c.width=w;c.height=h}}
- const top=boxOf($('#top .in'));Sea.wl=Math.max(H*.50,top.y+top.h+(small?150:84));Sea.hz=Sea.wl-(small?44:62);
+ const top=boxOf($('#top .in'));Sea.wl=Math.max(H*.50,top.y+top.h+(small?1.2*clamp(W*.222,70,120)+46:84));Sea.hz=Sea.wl-(small?44:62);
  Boat.k=small?clamp(W*.222,70,120):clamp(W*.0815,96,150);Boat.x=small?W*.455:W*.655;plain=null;const room=Math.max(200,H-Sea.wl);
  if(small)Object.assign(Whale,{x:W*.475,y:Sea.wl+room*.47,l:Math.min(W*1.02,room*1.25),pitch:.36});else Object.assign(Whale,{x:W*.480,y:Sea.wl+room*.47,l:Math.min(W*.76,room*2.25),pitch:.045});
  const m=$('#man').style;m.left=Boat.x-1.35*Boat.k+'px';m.top=Sea.wl-1.22*Boat.k+'px';m.width=2.85*Boat.k+'px';m.height=1.35*Boat.k+'px';$('#say').style.top=Sea.wl-1.2*Boat.k-32+'px';rock(performance.now());placeSay();
@@ -821,6 +825,14 @@ function mutter(now){if(still||now<aloneT||Y>H*.45||document.hidden||Boat.asleep
 const Hum={t:-1e9};
 $('#top').addEventListener('click',e=>{if(e.target.closest('a,button'))return;const f=fr.whale(),x=(e.clientX-f[0])/(f[2]*.52),y=(e.clientY-f[1])/(f[2]*(small?.30:.17));if(x*x+y*y<1&&G.v<.4){Hum.t=performance.now();speak('Did you feel that?',3200);aloneT=performance.now()+12e3;if(EAR.on)whaleSong();Boat.asleep=false}});
 $('#man').onclick=()=>{$('#say').setAttribute('aria-live','polite');aloneT=performance.now()+14e3;Boat.asleep=false;lastMove=performance.now();talkAt=(talkAt+1)%TALK.length;speak(TALK[talkAt]);Boat.pet=performance.now()+2200;note(3)};
+
+/* ---------- something bites ----------
+   Until you follow the line it tugs now and then: the rod bends, a light runs down the string and the button dips with it. */
+const Bite={at:0,n:0,t:-1e9,done:false};
+function bite(now){if(still||Bite.done)return;if(Y>H*.12){Bite.done=true;return}if(intro<1||document.hidden||Boat.asleep||now<Bite.at)return;if(!Bite.at){Bite.at=now+1200;return}Bite.at=now+5200+Bite.n++*900;Bite.t=now;Rope.tug=1;pluck(Sea.wl+120,small?4:7);const d=$('#dive');d.classList.remove('bite');void d.offsetWidth;d.classList.add('bite')}
+function drawBite(now){const q=(now-Bite.t)/1800;if(q<0||q>=1||Y>H)return;const r=Rope,y0=Boat.tipY,head=y0+q*q*(1.7-.7*q)*(H*1.06-y0),t=now/1000,c=ox,at=y=>{const i=(y-r.y0)/r.step;return y<Sea.wl?mix(Boat.tipX,ropeX(Sea.wl),clamp((y-y0)/(Sea.wl-y0))):ropeX(y)+Math.sin(i*.075+t*.7)*2.6*Math.min(1,i/20)},out=1-smooth(.8,1,q),hx=at(head),hy=head-Y;
+ const g=c.createRadialGradient(hx,hy,0,hx,hy,26);g.addColorStop(0,`rgba(255,226,150,${.55*out})`);g.addColorStop(1,'rgba(255,226,150,0)');c.fillStyle=g;c.fillRect(hx-26,hy-26,52,52);c.fillStyle='rgb(255,236,190)';
+ for(let i=0;i<20;i++){const y=head-i*(3+q*9);if(y<y0)break;c.globalAlpha=out*Math.pow(1-i/20,1.6);c.beginPath();c.arc(at(y),y-Y,3.1*(1-i/26),0,TAU);c.fill()}c.globalAlpha=1}
 
 /* ---------- questions for the project ---------- */
 const ASK={i:-1,t0:0,said:-1},hi=[0,0,0,0];let dim=1,wordOn=false;
@@ -944,7 +956,7 @@ function regroup(k){KM.k=k;KM.step=0;KM.done=false;KM.t0=performance.now()+(Tank
 $$('#groups .btn').forEach(b=>b.onclick=()=>{regroup(+b.dataset.g);note(3)});
 function lloyd(){const p=KM.pts,k=KM.k,s=new Float64Array(k*3),A=fr.groups(),ar=A[2]/A[3];let far=0;for(let i=0;i<p.length;i+=2){let w=0,b=1e9;for(let j=0;j<k;j++){const x=(p[i]-KM.to[j][0])*ar,y=p[i+1]-KM.to[j][1],e=x*x+y*y;if(e<b){b=e;w=j}}s[w*3]+=p[i];s[w*3+1]+=p[i+1];s[w*3+2]++}
  for(let j=0;j<k;j++)if(s[j*3+2]){const x=s[j*3]/s[j*3+2],y=s[j*3+1]/s[j*3+2];far=Math.max(far,Math.hypot(x-KM.to[j][0],y-KM.to[j][1]));KM.to[j]=[x,y]}return far}
-function runGroups(now){if(!KM.to.length)return;if(!KM.done&&now>KM.t0){KM.t0=now+(still?0:620);const far=lloyd();KM.step++;if(far<.004||KM.step>40){KM.done=true;KM.t0=now+7000}$('#kmo').textContent=KM.done?'settled after '+KM.step+' tries':'try '+KM.step;if(!still)tick(.2+KM.step*.05)}else if(KM.done&&now>KM.t0&&!still)regroup(KM.k);for(let j=0;j<KM.k;j++)for(let c=0;c<2;c++)KM.at[j*4+c]+=(KM.to[j][c]-KM.at[j*4+c])*(still?1:ez(.09))}
+function runGroups(now){if(!KM.to.length)return;if(!KM.done&&now>KM.t0){KM.t0=now+(still?0:620);const far=lloyd();KM.step++;if(far<.004||KM.step>40){KM.done=true;KM.t0=now+7000}$('#kmo').textContent=KM.done?'settled after '+KM.step+' guesses':'guess '+KM.step;if(!still)tick(.2+KM.step*.05)}else if(KM.done&&now>KM.t0&&!still)regroup(KM.k);for(let j=0;j<KM.k;j++)for(let c=0;c<2;c++)KM.at[j*4+c]+=(KM.to[j][c]-KM.at[j*4+c])*(still?1:ez(.09))}
 
 /* a small network: shortest path by Dijkstra's algorithm */
 const NET=(()=>{const at=[];for(let c=0;c<6;c++)for(let r=0;r<4;r++)at.push([-.94+c*.376+(rnd()-.5)*.19*(c>0&&c<5?1:.2),.78-r*.52+(rnd()-.5)*.30+(c&1?.08:-.08)]);at[1]=[-.96,.06];at[22]=[.96,-.04];
@@ -997,7 +1009,7 @@ function drawAuto(x,y,ok){const c=ox;c.save();c.translate(x,y);const s=small?.86
 function drawRadio(v,dt){const F=fr.radio(),X=d=>F[0]+((d-12)/2048*2-1)*F[2],Yh=h=>F[1]-h/48*F[3];ox.globalAlpha=v;for(const d of(small?[500,1000,1500]:[250,500,750,1000,1250,1500,1750]))tag(d>=1000?d/1000+' km':d+' m',X(d),F[1]+20,v*.8,{size:14.5,col:'#cfe2e4'});tag('2 km',X(2000)-6,F[1]+20,v*.8,{size:14.5,col:'#cfe2e4'});tag(Math.round(MAST.h*2)/2+' m mast',X(12)+16,Yh(MAST.h)-8,v,{al:'left',col:'#ffe7bd'});
  if(!still){AUTO.d+=dt*.085;if(AUTO.d>2010)AUTO.d=60}const ok=power(AUTO.d,MAST.h)>=SENS;ox.globalAlpha=v;drawAuto(X(AUTO.d),F[1]-1,ok);ox.globalAlpha=1;if(MAST.low<0&&Math.abs(MAST.h-MAST.to)<.4)tag('no signal here',X(MAST.at),F[1]-(small?62:66),v*.95,{col:'#ff9dbd'})}
 function drawBooks(v){const F=fr.books();BOOKS.slice(0,TOPN).forEach((b,r)=>{const y=F[1]+(r+(small?.70:.5))/TOPN*F[3],n=b[1].toLocaleString('en-IN');tag(n,F[0]+COL[r*4]*F[2]+10,y,v,{al:'left',weight:660});if(small)tag(b[0],F[0],y-F[3]/TOPN*.40,v*.95,{al:'left',size:14.5});else tag(b[0],F[0]-16,y,v*.95,{al:'right',size:16})})}
-function overlay(now,dt){const k=oc.width/W;ox.setTransform(k,0,0,k,0,0);ox.clearRect(0,0,W,Hc);drawStar(now);drawMoon(now);drawBoat(now);drawRope(now,dt);drawRings(now);const near=1-Math.abs(G.v-1);if(near>.35&&gl)drawMap(now,smooth(.55,1,near));
+function overlay(now,dt){const k=oc.width/W;ox.setTransform(k,0,0,k,0,0);ox.clearRect(0,0,W,Hc);drawStar(now);drawMoon(now);drawBoat(now);drawRope(now,dt);drawBite(now);drawRings(now);const near=1-Math.abs(G.v-1);if(near>.35&&gl)drawMap(now,smooth(.55,1,near));
  const t=gl?smooth(.55,1,1-Math.abs(G.v-2))*(Tank.u>=1?1:smooth(.72,1,Tank.u)):0;if(t>.01&&Tank.k>=0){if(Tank.y==='radio')drawRadio(t,dt);if(Tank.y==='books')drawBooks(t);if(Tank.y==='groups')drawCentres(now,t);if(Tank.y==='net')drawNet(t)}}
 function drawCentres(now,v){const F=fr.groups();for(let i=0;i<KM.k;i++){const x=F[0]+KM.at[i*4]*F[2],y=F[1]-KM.at[i*4+1]*F[3];ox.globalAlpha=v;ox.lineWidth=2;ox.strokeStyle='rgba(3,18,26,.7)';ox.beginPath();ox.arc(x,y,10.5,0,TAU);ox.stroke();ox.strokeStyle='#fff';ox.beginPath();ox.arc(x,y,8.5,0,TAU);ox.stroke();ox.fillStyle='#fff';ox.beginPath();ox.arc(x,y,2.6,0,TAU);ox.fill()}ox.globalAlpha=1}
 function drawNet(v){const F=fr.net();for(const[i,t]of[[NET.from,'from'],[NET.to,'to']])tag(t,F[0]+NET.at[i][0]*F[2],F[1]-NET.at[i][1]*F[3]-24,v,{size:15})}
@@ -1018,7 +1030,7 @@ function frame(now){requestAnimationFrame(frame);if(document.hidden)return;const
  if(Y<H){const[bx,b_]=spot(1.02,1.0),by=b_-Y,near=pw&&Math.hypot(PT.tx-bx,PT.ty-by)<130;Boat.look+=((pw?-clamp(Math.atan2(PT.ty-by,Math.max(40,PT.tx-bx))*.5,-.38,.34):Math.sin(clock*.23)*.05-Rope.tug*.25)-Boat.look)*ez(.06);Boat.turn+=((pw&&PT.tx<bx-20?-.26:Math.sin(clock*.17+2)*.12)-Boat.turn)*ez(.05);Boat.glad+=((near||now<Boat.pet?1:0)-Boat.glad)*ez(.05);Boat.wag=still?0:Math.sin(clock*2.6+Boat.beat)*(.10+Boat.glad*.24);Boat.beat+=Boat.glad*dt*.007;if(!still&&now-Math.max(lastMove,born)>45e3)Boat.asleep=true;Boat.nod+=((Boat.asleep?.34:Math.sin(clock*.31)*.035)-Boat.nod)*ez(.03)}
  if(!asked&&Math.abs(G.v-1)<.06&&now-born>900){asked=true;setTimeout(()=>{if(ASK.i<0&&!wordOn)ask(0)},700)}
  rock(now);runAsk(now);capV+=(capH-capV)*(still?1:ez(.14));runTank(dt);swim(now,dt);if(seenTank()||Tank.u<1){if(holding('fractal'))runJob(now);if(holding('pixels'))runPixels(now);if(holding('sorting'))runSort(now);if(holding('led'))runMorse(now);if(holding('groups'))runGroups(now);if(holding('net'))runNet(dt)}MAST.h+=(MAST.to-MAST.h)*(still?1:ez(.09));if(MADE.bed)runSand(now,dt);
- mutter(now);if(gl)light(now);overlay(now,dt);ears(now)}
+ mutter(now);bite(now);if(gl)light(now);overlay(now,dt);ears(now)}
 function afloat(time){const u=CP.u,k=Boat.k;gl.useProgram(CP.p);gl.bindVertexArray(crewVao);gl.enable(gl.BLEND);gl.uniform4f(u.uAt,Boat.x,Boat.y-Y,k,Boat.roll);gl.uniform4f(u.uMv,-Boat.nod,Boat.look,Boat.wag,still?0:.012*Math.sin(clock*1.45));gl.uniform4f(u.uMw,Boat.bend,Boat.turn,still?0:Math.sin(clock*1.1)*.10,0);gl.uniform2f(u.uRes,W,Hc);gl.uniform2f(u.uSway,YAWN+lean[0]*.05,TILT);
  gl.uniform1f(u.uTime,time);gl.uniform1f(u.uDpr,gc.width/W);gl.uniform1f(u.uDawn,Sea.dawn);gl.uniform1f(u.uSea,Sea.wl-Y);gl.uniform1f(u.uDot,small?.56:.62);gl.uniform1f(u.uIn,intro);
  gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.uniform1i(u.uPass,0);gl.drawArrays(gl.POINTS,0,SOLIDS);gl.blendFunc(gl.ONE,gl.ONE);gl.uniform1i(u.uPass,1);gl.drawArrays(gl.POINTS,SOLIDS,crewN-SOLIDS);gl.bindVertexArray(null)}
@@ -1042,8 +1054,9 @@ let intro=0;
 /* ---------- moving about ---------- */
 const bar=$('#bar');let drift=0;
 function glide(to,ms){cancelAnimationFrame(drift);const a=scrollY,t0=performance.now();if(still){scrollTo(0,to);return}root.style.scrollBehavior='auto';const step=t=>{const q=clamp((t-t0)/ms),e=q<.5?4*q*q*q:1-Math.pow(-2*q+2,3)/2;scrollTo(0,mix(a,to,e));if(q<1)drift=requestAnimationFrame(step);else stop()};const stop=()=>{cancelAnimationFrame(drift);drift=0;root.style.scrollBehavior='';for(const e of['wheel','touchstart','keydown'])removeEventListener(e,stop)};for(const e of['wheel','touchstart','keydown'])addEventListener(e,stop,{passive:true});drift=requestAnimationFrame(step)}
-$('#dive').onclick=()=>glide(Math.max(0,Math.min(BOX.project.y+BOX.project.h/2-H/2,boxOf($('#project h2')).y-86)),3400);
-$('#up').onclick=()=>{Sea.dawnTo=1;glide(0,4200);aloneT=performance.now()+4500;$('#man').focus({preventScroll:true})};
+$('#dive').onclick=()=>{Bite.done=true;$('#dive').classList.remove('bite');if(!EAR.on&&!EAR.hush)try{$('#snd').click()}catch(e){}glide(Math.max(0,Math.min(BOX.project.y+BOX.project.h/2-H/2,boxOf($('#project h2')).y-86)),3400)};
+addEventListener('pointerdown',()=>{lastMove=performance.now();Boat.asleep=false});
+$('#up').onclick=()=>{lastMove=performance.now();Boat.asleep=false;Sea.dawnTo=1;glide(0,4200);aloneT=performance.now()+4500;$('#man').focus({preventScroll:true})};
 $('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('rohitkarumuri70@gmail.com');b.textContent='Copied'}catch(_){const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}setTimeout(()=>b.textContent='Copy',2200)};
 // opened from a folder instead of a server, the page draws the same PDF itself
 const NAMEPDF='Karumuri_Rohit_Resume.pdf';
