@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<</Type/Catalog/Pages 2 0 R/Lang(en)>>
+endobj
+2 0 obj
+<</Type/Pages/Kids[3 0 R]/Count 1>>
+endobj
+3 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</Font<</F1 4 0 R/F2 5 0 R>>>>/Contents 6 0 R/Annots[<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[51.02 770.12 121.85 779.56]/A<</S/URI/URI(https://rohitk70.github.io)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[136.35 770.12 252.78 779.56]/A<</S/URI/URI(mailto:rohitkarumuri70@gmail.com)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[267.28 770.12 352.06 779.56]/A<</S/URI/URI(https://github.com/Rohitk70)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[366.56 770.12 537.66 779.56]/A<</S/URI/URI(https://www.linkedin.com/in/rohit-karumuri-2625831aa)>>>><</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[382.7 582.42 544.25 592.02]/A<</S/URI/URI(https://github.com/Rohitk70/clinical-triage-rag)>>>>]>>
+endobj
+4 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
+endobj
+5 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding>>
+endobj
+6 0 obj
+<</Length 7560>>
+stream
+BT /F2 21 Tf 0.086 0.106 0.114 rg 51.02 788.62 Td (Karumuri Rohit) Tj ET
+BT /F1 9.3 Tf 0.408 0.447 0.463 rg 51.02 772.12 Td (rohitk70.github.io) Tj ET
+BT /F1 9.3 Tf 0.408 0.447 0.463 rg 136.35 772.12 Td (rohitkarumuri70@gmail.com) Tj ET
+BT /F1 9.3 Tf 0.408 0.447 0.463 rg 267.28 772.12 Td (github.com/Rohitk70) Tj ET
+BT /F1 9.3 Tf 0.408 0.447 0.463 rg 366.56 772.12 Td (linkedin.com/in/rohit-karumuri-2625831aa) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 755.62 Td (B.Tech in Computer and Communication Engineering, MIT Manipal, CGPA 7.9. Looking for a first full-time role) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 742.12 Td (in AI or software. Can join by 1 March 2027, or sooner.) Tj ET
+BT /F2 11.2 Tf 0.086 0.106 0.114 rg 51.02 719.62 Td (Skills) Tj ET
+0.835 0.855 0.863 RG 0.6 w 51.0236220472441 714.12 m 544.25 714.12 l S
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 697.52 Td (Languages) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 133.02 697.52 Td (Python, SQL, Java, C, C++, MATLAB) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 683.42 Td (AI) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 133.02 683.42 Td (Retrieval-augmented generation \(RAG\), embeddings, vector databases, prompt engineering,) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 133.02 669.92 Td (LLM evaluation) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 655.82 Td (Tools) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 133.02 655.82 Td (LangChain, ChromaDB, Ollama, FastAPI, Streamlit, pandas, SQLite, Android, Git, Docker) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 641.72 Td (Coursework in) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 133.02 641.72 Td (OpenCV, OpenMP, MPI, CUDA, Hadoop, Hive, Spark, NS-3, C sockets, ARM Cortex-M3) Tj ET
+BT /F2 11.2 Tf 0.086 0.106 0.114 rg 51.02 619.22 Td (Projects) Tj ET
+0.835 0.855 0.863 RG 0.6 w 51.0236220472441 613.72 m 544.25 613.72 l S
+BT /F2 10.2 Tf 0.086 0.106 0.114 rg 51.02 597.32 Td (Clinical triage assistant) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 491.43 597.32 Td (2025 – 2026) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 172.97 597.32 Td (Final-year project, grade A) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 51.02 584.42 Td (Python, LangChain, ChromaDB, FastAPI, Ollama, Docker) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 382.7 584.42 Td (github.com/Rohitk70/clinical-triage-rag) Tj ET
+BT /F1 10 Tf 0.408 0.447 0.463 rg 51.02 569.22 Td (–) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 569.22 Td (Answers clinical questions from World Health Organization guides, over 2,000 pages, and shows the) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 555.72 Td (document and page behind each answer. Runs offline.) Tj ET
+BT /F1 10 Tf 0.408 0.447 0.463 rg 51.02 541.32 Td (–) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 541.32 Td (Searches by meaning \(vector search\) and by exact words \(BM25\), then merges the two lists with reciprocal) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 527.82 Td (rank fusion.) Tj ET
+BT /F1 10 Tf 0.408 0.447 0.463 rg 51.02 513.42 Td (–) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 513.42 Td (A local Mistral 7B model writes the answer from the passages found, and is told to refuse when they do not) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 499.92 Td (cover the question.) Tj ET
+BT /F1 10 Tf 0.408 0.447 0.463 rg 51.02 485.52 Td (–) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 485.52 Td (Tested on 12 questions: it found the right document for 10 of the 11 that the documents cover.) Tj ET
+BT /F1 10 Tf 0.408 0.447 0.463 rg 51.02 471.12 Td (–) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 61.02 471.12 Td (FastAPI service with a Streamlit page, a request log in SQLite and a Docker Compose setup.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 453.02 Td (Radio link model) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 523.12 453.02 Td (2026) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 138.04 453.02 Td (MATLAB. Finds the mast height that covers a 2 km road at 900 MHz: 22.5 m gives) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 439.52 Td (full coverage, against 78% at 10 m.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 423.22 Td (Money tracker for Android) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 523.12 423.22 Td (2024) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 183.04 423.22 Td (Java and SQLite. Accounts, cash in and out, history, currency converter,) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 409.72 Td (SIP and lump-sum calculator.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 393.42 Td (Face mask detector) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 523.12 393.42 Td (2021) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 151.39 393.42 Td (Python, OpenCV and Keras, on live video. Team of three.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 377.12 Td (Video steganography) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 523.12 377.12 Td (2020) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 159.71 377.12 Td (Hides a text message inside a video file. Diploma final project.) Tj ET
+BT /F2 11.2 Tf 0.086 0.106 0.114 rg 51.02 354.62 Td (Training) Tj ET
+0.835 0.855 0.863 RG 0.6 w 51.0236220472441 349.12 m 544.25 349.12 l S
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 332.72 Td (Hruthika Technologies Pvt. Ltd. \(HruthiAI\), Hyderabad) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 482.46 332.72 Td (Jun – Jul 2025) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 319.82 Td (Industrial training. Project: a Python and pandas script that checks every record against set rules, separates) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 306.32 Td (clean rows from rejected ones and writes down the reason for each rejection.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 289.82 Td (JTT Business IT Solutions Pvt. Ltd., Hyderabad) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 451.31 289.82 Td (Nov 2019 – May 2020) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 276.92 Td (Six-month industrial training, part of the diploma. Learned software development by studying existing projects.) Tj ET
+BT /F2 11.2 Tf 0.086 0.106 0.114 rg 51.02 254.42 Td (Education) Tj ET
+0.835 0.855 0.863 RG 0.6 w 51.0236220472441 248.92 m 544.25 248.92 l S
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 232.52 Td (Manipal Institute of Technology, MAHE) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 523.12 232.52 Td (2027) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 219.62 Td (B.Tech, Computer and Communication Engineering. CGPA 7.9 / 10, final semester 9.0. All coursework) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 206.12 Td (completed in December 2026.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 189.62 Td (Government Polytechnic, Masab Tank, Hyderabad) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 523.12 189.62 Td (2020) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 176.72 Td (Diploma, Computer Engineering.) Tj ET
+BT /F2 11.2 Tf 0.086 0.106 0.114 rg 51.02 154.22 Td (Activities) Tj ET
+0.835 0.855 0.863 RG 0.6 w 51.0236220472441 148.72 m 544.25 148.72 l S
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 131.52 Td (National Cadet Corps, Army Wing) Tj ET
+BT /F1 9.5 Tf 0.408 0.447 0.463 rg 491.43 131.52 Td (2017 – 2020) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 218.04 131.52 Td (A, B and C certificates, with an A grade in the first two.) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 51.02 118.02 Td (Army Attachment Camp.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 101.72 Td (Economics and Finance Society of Manipal \(ESOM\)) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 301.97 101.72 Td (Member of the management committee.) Tj ET
+BT /F2 10 Tf 0.086 0.106 0.114 rg 51.02 85.42 Td (Languages spoken) Tj ET
+BT /F1 10 Tf 0.180 0.212 0.224 rg 148.6 85.42 Td (English, Telugu, Hindi.) Tj ET
+endstream
+endobj
+7 0 obj
+<</Title(Karumuri Rohit - Resume)/Author(Karumuri Rohit)>>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000063 00000 n 
+0000000114 00000 n 
+0000000902 00000 n 
+0000000990 00000 n 
+0000001083 00000 n 
+0000008692 00000 n 
+trailer
+<</Size 8/Root 1 0 R/Info 7 0 R>>
+startxref
+8766
+%%EOF
